@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>戏剧揭晓</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page" id="page">
+    <section class="intro-screen" id="introScreen">
+      <p class="intro-tip">友情提醒：请保持镇定</p>
+      <h1 class="intro-title">点击屏幕，将为你揭露西政最沙雕的人</h1>
+      <p class="intro-subtitle">轻触任意位置，答案马上揭晓</p>
+    </section>
+
+    <section class="reveal-screen" id="revealScreen" aria-hidden="true">
+      <div class="headline-wrap">
+        <p class="reveal-tag">真相时刻</p>
+        <h2 class="reveal-title">当当当当，主角登场</h2>
+      </div>
+
+      <div class="photo-stage" id="photoStage">
+        <img
+          class="friend-photo"
+          id="friendPhoto"
+          src="./images/friend-photo.png"
+          alt="揭晓照片"
+        >
+        <div class="photo-glow"></div>
+      </div>
+
+      <button class="replay-button" id="replayButton" type="button">重新播放</button>
+    </section>
+
+    <canvas class="crack-canvas" id="crackCanvas" aria-hidden="true"></canvas>
+    <div class="flash-layer" id="flashLayer" aria-hidden="true"></div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

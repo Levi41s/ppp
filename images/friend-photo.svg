@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">替换成朋友照片</title>
+  <desc id="desc">这是一个占位图，请替换成你朋友的照片。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211329"/>
+      <stop offset="100%" stop-color="#4e1838"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#ff9fc0" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ff9fc0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <circle cx="400" cy="340" r="120" fill="#ffd7e3" fill-opacity="0.9"/>
+  <rect x="240" y="500" width="320" height="250" rx="160" fill="#ffd7e3" fill-opacity="0.9"/>
+  <text x="400" y="845" fill="#fff0f5" font-size="48" text-anchor="middle" font-family="Arial, sans-serif">把这里换成朋友照片</text>
+  <text x="400" y="905" fill="#ffc1d5" font-size="28" text-anchor="middle" font-family="Arial, sans-serif">文件位置：images/friend-photo.svg</text>
+</svg>
